@@ -7,6 +7,7 @@ const Navbar = () => {
             <Link to="/about">About</Link>
             <Link to="/service">Service</Link>
             <Link to="/contact">Contact</Link>
+            <Link to="/task">Task</Link>
             <Link to="/products">Products</Link>
             <Link to="/productDetails/1">Product Details</Link>
             

@@ -2,11 +2,12 @@ const Task = require('../models/Task');
 
 const createTask = async (req, res,next) => {
     try {
-        const { title, description, priority } = req.body;
+        const { title, description,status,priority } = req.body;
 
         const task = await Task.create({
             title,
             description,
+            status,
             priority
         });
 
@@ -41,7 +42,7 @@ const getTaskById = async (req, res,next) => {
 };
 const updateTask=async(req,res,next)=>{
     try{
-        const task=await Task.findByIdAndUpdate(req.params.id,req.body);
+        const task=await Task.findByIdAndUpdate(req.params.id,req.body,{new:true, runValidators: true});
         if(!task){
             return res.status(404).json({msg:"Task not found"});
         }

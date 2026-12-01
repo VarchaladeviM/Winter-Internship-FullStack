@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Service from './pages/Service'
 import Contact from './pages/Contact'
+import Task from './pages/Task'
 import Products from './pages/Products'
 import ProductDetails from './pages/ProductDetails'
 
@@ -24,6 +25,9 @@ const App = () => {
                 <Route path="/service" element={<Service />} />
 
                 <Route path="/contact" element={<Contact />} />
+
+                <Route path='/task' element={<Task />} />
+
 
                 <Route path="/products" element={<Products />} />
 
